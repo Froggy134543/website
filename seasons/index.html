@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to My Website</h1>
+      <p>This is a simple minecraft bedrock wikipedia</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="controls">
+          <h2 id="aboutHeading">About</h2>
+          <p id="introText">Here you can choose any of these 4 blocks to read about.</p>
+          <button class="block-button" data-title="Diamonds" data-image="images/download (4).jpg" data-text="Diamond ore is a rare ore that generates deep underground and is the most abundant and reliable source of diamonds. It spawns from Y-level 16 to bedrock, and is most commonly found between Y-levels 5 and 12. It can be mined with an iron pickaxe or better, and drops one diamond when mined.">Diamonds</button>
+          <button class="block-button" data-title="Emeralds" data-image="images/emerald_ore.png" data-text="Emerald ore is an extremely rare ore that generates mostly in mountains and is the most abundant and reliable source of emeralds. It spawns from Y-level 82 to -2. It can be mined with an iron pickaxe or better, and drops one emerald when mined.">Emeralds</button>
+          <button class="block-button" data-title="Gold" data-image="images\gold_ore.jpg" data-text="Gold ore is a common ore that generates in various biomes and is a valuable resource. It spawns from Y-level 84 to -5, and is most commonly found between Y-level 8 and 12. It can be mined with an iron pickaxe or better, and drops one raw gold ingot when mined.">Gold</button>
+          <button class="block-button" data-title="Redstone" data-image="images\redstone_ore.png" data-text="Redstone ore is a rare ore that generates deep underground and is used to create redstone circuits. It spawns from Y-level 12 to -5, and is most commonly found between Y-levels 5 and 12. It can be mined with an iron pickaxe or better, and drops one redstone dust when mined.">Redstone</button>
+        </div>
+
+        <div id="infoPanel" class="info-panel">
+          <img id="blockImage" src="" alt="Block image" />
+          <div class="info-text">
+            <h3 id="blockTitle">Diamonds</h3>
+            <p id="message"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
